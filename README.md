@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Plant Disease Detection System
 
 This repository contains the code for a Plant Disease Detection System, which uses deep learning techniques to identify and classify plant diseases from images. The system is built with a combination of Flask for the web application, TensorFlow and Keras for the model, and various other libraries for image processing and data visualization.
@@ -74,3 +75,6 @@ The dataset contains images of plant leaves categorized into healthy and various
 # Contribution
 
 Feel free to contribute to this project by opening issues or submitting pull requests. For major changes, please open an issue first to discuss what you would like to change.
+=======
+# Plant-Disease-Detection-System-
+>>>>>>> c077fe66a0610a1e7c78e418aacd2da6c652ba8e
