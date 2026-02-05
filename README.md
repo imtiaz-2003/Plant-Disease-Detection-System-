@@ -73,8 +73,5 @@ The dataset contains images of plant leaves categorized into healthy and various
 - **Validation**: Images used for validating the model's performance.
 
 # Contribution
-
 Feel free to contribute to this project by opening issues or submitting pull requests. For major changes, please open an issue first to discuss what you would like to change.
-=======
-# Plant-Disease-Detection-System-
->>>>>>> c077fe66a0610a1e7c78e418aacd2da6c652ba8e
+
